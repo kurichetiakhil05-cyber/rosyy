@@ -1,0 +1,499 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Rosy ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #100b1d;
+    color: #fff;
+    font-family: 'Segoe UI', sans-serif;
+    overflow-x: hidden;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+    background:
+    radial-gradient(circle at top, #FFC0CB, transparent 55%),
+    linear-gradient(140deg,#100b1d,#25102f,#808080);
+}
+
+.hero-content {
+    max-width: 700px;
+    animation: appear 2s ease;
+}
+
+.small {
+    color: #e9a6d0;
+    letter-spacing: 5px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 10vw, 85px);
+    color: #EE82EE;
+    margin: 25px 0;
+    text-shadow: 0 0 30px #ff69b4;
+}
+
+.hero p {
+    color: #ead6e9;
+    font-size: 18px;
+    line-height: 2;
+}
+
+.heart {
+    font-size: 55px;
+    margin: 25px;
+    animation: heartbeat 1.5s infinite;
+}
+
+.btn {
+    margin-top: 35px;
+    display: inline-block;
+    padding: 14px 30px;
+    border: 1px solid #ff9dcb;
+    color: #DDA0DD;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: .4s;
+}
+
+.btn:hover {
+    background: #C8A2C8;
+    color: white;
+    box-shadow: 0 0 25px #ff69b4;
+}
+
+section {
+    padding: 85px 20px;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+}
+
+.heading {
+    text-align: center;
+    font-size: 34px;
+    color: #ff9dcb;
+    margin-bottom: 35px;
+}
+
+.card {
+    background: linear-gradient(135deg,#ffffff12,#ffffff05);
+    border: 1px solid #e99bc544;
+    border-radius: 22px;
+    padding: 30px;
+    margin: 25px 0;
+    box-shadow: 0 10px 40px #0004;
+    transition: .4s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #C1E1C1;
+    box-shadow: 0 0 25px #ff69b422;
+}
+
+.card h2 {
+    color: #89CFF0;
+    margin-bottom: 20px;
+    font-size: 23px;
+}
+
+.card p {
+    color: #e8dbea;
+    line-height: 2;
+    font-size: 16px;
+}
+
+.icon {
+    font-size: 38px;
+    margin-bottom: 18px;
+}
+
+.highlight {
+    color: #98FF98;
+    font-weight: bold;
+}
+
+.quote {
+    text-align: center;
+    padding: 55px 25px;
+    background: #008080;
+    border-top: 1px solid #ff9dcb33;
+    border-bottom: 1px solid #ff9dcb33;
+}
+
+.quote p {
+    font-size: 23px;
+    color: #F0E68C;
+    line-height: 1.9;
+    font-style: italic;
+}
+
+.final {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 35px 20px;
+    background: radial-gradient(circle,#482344,#100b1d 70%);
+}
+
+.final-content {
+    max-width: 650px;
+}
+
+.final h1 {
+    font-size: clamp(35px, 8vw, 60px);
+    color: #89CFF0;
+    margin: 25px 0;
+}
+
+.final p {
+    line-height: 2;
+    font-size: 17px;
+    color: #f0dcec;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #bb91b5;
+    font-size: 13px;
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: 1s;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.floating {
+    position: fixed;
+    bottom: -30px;
+    z-index: 5;
+    pointer-events: none;
+    animation: floatUp 8s linear forwards;
+}
+
+@keyframes heartbeat {
+    50% { transform: scale(1.2); }
+}
+
+@keyframes appear {
+    from {opacity:0; transform:translateY(30px);}
+    to {opacity:1; transform:translateY(0);}
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(40deg);
+        opacity: 0;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- INTRO -->
+
+<div class="hero">
+
+<div class="hero-content">
+
+<div class="small">A LITTLE SOMETHING FROM MY HEART</div>
+
+<div class="heart">💖</div>
+
+<h1>Dear Rosy</h1>
+
+<p>
+Konta manditho roju maatladukokapoyina,
+mana manasulo vallaki ichey priority
+yeppatiki maaradhu...
+</p>
+
+<a href="#story" class="btn">
+Yenduko cheppalanipinchi rasanu chaduvu Rosy ❤️
+</a>
+
+</div>
+</div>
+
+
+<!-- MEMORIES -->
+
+<section id="story">
+
+<div class="container">
+
+<h1 class="heading">Konni chinna Memories ✨🌷</h1>
+
+<div class="card reveal">
+
+<div class="icon">🌻🌇</div>
+
+<p>
+Okappudu naa roju ela start ayyedho telusa?
+
+Poddunne nidra lechagane mundhu gurthochedhi
+nee message vachindha ani.
+
+Nee message lekapothe call kosam chusevadini.
+Nee voice vinakapothe yedola undedi roju..
+
+Nuvvu em chesthunnavo, ela unnave ani
+telusukovadam naa daily routine la aipoindi appudu...
+podunne nunchi sayantram daka neethone matadutu undevadni...😅
+
+Alaa ippudu lekapoyina,
+aa memories maatram inka gurtunnayi. ❤️
+</p>
+
+</div>
+
+
+<div class="card reveal">
+
+<div class="icon">🥺</div>
+
+
+<p>
+Ippudu mana madhya maatlu konchem thaggayi.
+Actually chalaa taggipoyaiii...
+Reason yenti ani inka ardamkatalledu nakuu..😢
+Appatila messages levu💬,
+calls levu📞, roju matadukotalu levu.
+
+Kaani oka  maatram nijam Rosy...
+
+Nuvvu naatho roju maatladakapoyina,
+naa life lo neeku unna place maatram
+eppudu thaggadhu.
+
+
+Konni relations enta dooram unna valla 
+value yeppatiki deggaragane untayi. ❤️
+</p>
+
+</div>
+
+
+<div class="card reveal">
+
+<div class="icon">🫂</div>
+
+
+<p>
+Nee life lo nuv chalane kolpoyav ...
+
+
+Em jarigindo, entha baadhapaddavo
+naaku anni naku telsuu...
+
+Kaani okati nen yedaite korukunnano 
+adi alane chestunnav
+aa badhal nunchi baytaki ochi 
+nee life manchiga explore cheyali nuvvu 
+ani korukunna....
+
+Nuvvu malli manasaara navvali.
+Nee life lo manchi rojulu raavali....
+ani kuda anukunnnaa....
+
+Nuvvu korukunna prathi manchi vishayam
+nee jeevithamlo jaragaali anukunnaa...
+
+I think avii jarugutunnai ani kuda anukuntunnaa...
+
+Nuvvu ekkada unna happy ga undaali Rosy. ❤️
+</p>
+
+</div>
+
+
+<div class="card reveal">
+
+<div class="icon">🌸</div>
+
+
+<p>
+Mana madhya enni rojulu gap vachina,
+entha dooram perigina...
+
+Nuvvu okappudu ippudu roju 
+intakamundula undakapoina...
+parleduuu...
+
+Nuvvu naa best friend ga unna aa rojulu
+naa life lo eppatiki special.
+
+Yenduko cheppali anipinchindi
+nee memories tho baadhapadali ani kuda kaadhu.
+
+Aa memories ni oka beautiful part of life la
+yeppatiki gurtupettukuntanuu. ❤️
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- QUOTE -->
+
+<div class="quote reveal">
+
+<p>
+"Prathi roju maatladukune vaalle
+manaki daggaraina vaallu kaadhu...
+
+Konni rojulu maatladakapoyina
+mana manasulo alage undipoye vaalle
+nijamaina special person naa life lo adi nuvve..." 
+</p>
+
+<br>
+
+<span style="color:#ff9dcb;">— For My Best Friend Rosy 🩷</span>
+
+</div>
+
+
+<!-- FINAL MESSAGE -->
+
+<section class="final">
+
+<div class="final-content reveal">
+
+<div class="heart">💌🌷</div>
+
+<h1>Forever My Best Friend</h1>
+
+<p>
+Rosy...
+
+Nuvvu life lo yeppudu, yekkada , yevarito unna
+sare ...
+
+Nee happiness ni manasaara korukune
+vaallalo nenu okadini.
+
+Nuvvu naatho maatladina,
+maatladakapoyina...
+
+Yeppatiki Nuvvu naa best friend ve aa vishayam
+maatram maaradhu....
+
+Nee life lo inka manchi moments raavali.
+Nee kallalo eppudu aanandam undaali.
+Nee face meeda aa beautiful smile
+eppudu alage undaali.
+
+Ninnu eppatiki gurthupettukune
+oka friend ga nenu untaanu.
+
+<br><br>
+
+<strong style="color:#ff9dcb;">
+Thank You For Being A Beautiful Part Of My Life.
+</strong>
+
+<br><br>
+
+Nuvvu Ekkada Unna Happy Ga Undali Rosy. ❤️
+
+</p>
+
+<div class="heart">❤️</div>
+
+
+<p>Forever My Best Friend, Rosy. 🌸</p>
+
+</div>
+
+</section>
+
+
+<footer>
+Made with love❤️
+<br><br>
+For Someone Who Will Always Be Special in my life ✨...
+</footer>
+
+
+<script>
+
+// Reveal animation
+
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if(entry.isIntersecting) {
+            entry.target.classList.add("show");
+        }
+    });
+}, {threshold: 0.12});
+
+document.querySelectorAll(".reveal").forEach(el => {
+    observer.observe(el);
+});
+
+
+// Floating hearts
+
+setInterval(() => {
+
+    const heart = document.createElement("div");
+
+    heart.className = "floating";
+
+    heart.innerHTML = ["❤️","💗","🌸","✨","💕"][
+        Math.floor(Math.random()*5)
+    ];
+
+    heart.style.left = Math.random()*100 + "vw";
+    heart.style.fontSize = (15 + Math.random()*20) + "px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 8000);
+
+}, 900);
+
+</script>
+
+</body>
+</html>
